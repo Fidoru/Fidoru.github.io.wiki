@@ -1,5 +1,10 @@
-# Propuestas de proyectos
-* Deteccion del estado de las salas de reuniones
-* Monitorizacion de la luminosidad y temperatura en el puesto de trabajo
-* Aplicacion de machine learning para identificar grupos de reservas
-* Contribuir a proyectos open source
+
+* Analizar mediante inteligencia artificial los datos de reservas.
+   * Generador de datos
+* Accesibilidad web
+* Monitorizacion de luz y temperatura.
+* Smart meeting rooms. 
+   * Detectar el estado de las salas con sensores.
+   * Cancelación y reserva in situ de salas vacías.
+* Participación en proyectos open source
+* Virtualización ( Docker, Kubernetes )
